@@ -10,3 +10,4 @@ List of topics:
 
 
 # Topics we've discussed (but can revisist)
+[How to read a paper using AI](https://svr-sk818-web.cl.cam.ac.uk/keshav/blog/posts/2026-12-04-how-to-read-a-paper-using-ai.html)
